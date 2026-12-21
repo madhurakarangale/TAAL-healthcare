@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <filter id="paperGrain" color-interpolation-filters="sRGB">
+    <feTurbulence
+      type="fractalNoise"
+      baseFrequency="0.035 0.055"
+      numOctaves="4"
+      seed="8"
+      stitchTiles="stitch"
+    />
+    <feColorMatrix type="saturate" values="0" />
+    <feComponentTransfer>
+      <feFuncR type="linear" slope="0.32" intercept="0.62" />
+      <feFuncG type="linear" slope="0.32" intercept="0.62" />
+      <feFuncB type="linear" slope="0.32" intercept="0.62" />
+      <feFuncA type="table" tableValues="0 0.2" />
+    </feComponentTransfer>
+  </filter>
+  <rect width="240" height="240" fill="#f5f3ed" />
+  <rect width="240" height="240" filter="url(#paperGrain)" opacity="0.5" />
+</svg>

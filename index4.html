@@ -1,0 +1,1002 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TAAL+ Healthcare — Pharmacy &amp; HIV Care</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles4.css" />
+</head>
+
+<body class="page-v4">
+  <!-- ================= HEADER ================= -->
+  <header class="site-header">
+    <!-- 1st Line Header -->
+    <div class="header-top">
+      <div class="container header-top-inner">
+        <input type="checkbox" id="mobile-search-toggle" class="mobile-toggle-input" aria-label="Toggle medicine search" />
+
+        <div class="header-brand-group">
+          <a href="#top" class="brand" aria-label="TAAL+ Healthcare Home">
+            <span class="brand-mark">TAAL<span class="brand-plus">+</span></span>
+            <span class="brand-sub">Healthcare</span>
+          </a>
+
+          <span class="header-divider" aria-hidden="true"></span>
+
+          <button type="button" class="location-picker" aria-label="Change delivery location">
+            <svg class="icon-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 21s-6-5.33-6-10a6 6 0 1 1 12 0c0 4.67-6 10-6 10Z" />
+              <circle cx="12" cy="11" r="2.2" />
+            </svg>
+            <span class="location-text">
+              <span class="location-label">Delivery to</span>
+              <span class="location-value">
+                Pune, 411001
+                <svg class="icon-chevron-sm" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="m4 6 4 4 4-4" />
+                </svg>
+              </span>
+            </span>
+          </button>
+        </div>
+
+        <form class="search-box" role="search" action="pharmacy.html" method="get">
+          <svg class="icon-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7" />
+            <path d="m20 20-3.8-3.8" />
+          </svg>
+          <label for="medicine-search" class="sr-only">Find medicines</label>
+          <input
+            id="medicine-search"
+            type="search"
+            placeholder="Find medicines"
+            autocomplete="off"
+          />
+        </form>
+
+        <div class="header-actions">
+          <label for="mobile-search-toggle" class="action-btn action-btn--search-toggle" title="Find medicines" aria-label="Open medicine search">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="7" />
+              <path d="m20 20-3.8-3.8" />
+            </svg>
+          </label>
+
+          <a href="pharmacy.html#products" class="action-btn action-btn--lime" aria-label="Offers and discounts" title="Offers">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z" />
+              <circle cx="7.5" cy="7.5" r="1" fill="currentColor" />
+            </svg>
+          </a>
+
+          <a href="pharmacy.html#cart-summary" class="action-btn action-btn--cart" aria-label="Shopping bag" title="Shopping bag">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 8h12l-1 12H7L6 8Z" />
+              <path d="M9 8V6a3 3 0 0 1 6 0v2" />
+            </svg>
+          </a>
+
+          <a href="#contact" class="login-pill-btn" aria-label="Login">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="8.5" r="3.5" />
+              <path d="M5 19.5c1.5-3.2 4.2-4.5 7-4.5s5.5 1.3 7 4.5" />
+            </svg>
+            <span>Login</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2nd Line Header: Soft Mint Navigation Strip -->
+    <nav class="header-nav" aria-label="Primary navigation">
+      <div class="container header-nav-wrap">
+        <input type="checkbox" id="nav-toggle" class="mobile-toggle-input" aria-label="Toggle navigation menu" />
+
+        <div class="header-nav-bar">
+          <span class="mobile-nav-label">Menu</span>
+          <label for="nav-toggle" class="hamburger-btn" aria-label="Toggle navigation menu">
+            <span class="hamburger-lines" aria-hidden="true">
+              <span></span>
+              <span></span>
+              <span></span>
+            </span>
+          </label>
+        </div>
+
+        <div class="header-nav-inner">
+          <a href="#services" class="nav-link has-dropdown">
+            SERVICES
+            <svg class="nav-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m4 6 4 4 4-4" />
+            </svg>
+          </a>
+          <a href="pharmacy.html" class="nav-link has-dropdown">
+            PHARMACY
+            <svg class="nav-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m4 6 4 4 4-4" />
+            </svg>
+          </a>
+          <a href="#how-it-works" class="nav-link has-dropdown">
+            HEALTH RESOURCES
+            <svg class="nav-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m4 6 4 4 4-4" />
+            </svg>
+          </a>
+          <a href="#why-taal" class="nav-link nav-link--accent">WHY TAAL+</a>
+          <a href="#care-team" class="nav-link">ABOUT US</a>
+          <a href="#contact" class="nav-link">CONTACT</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- ================= HERO SECTION ================= -->
+    <section class="hero-v4">
+      <div class="hero-v4-bg" aria-hidden="true"></div>
+      <div class="hero-inclusive-art" aria-hidden="true">
+        <img
+          src="C:\Users\Madhura\OneDrive\Desktop\Internship Crezvatic\Final Website\assets\images\Untitled design (3) (1).png"
+          alt=""
+          width="255"
+          height="396"
+        />
+      </div>
+
+      <div class="container">
+        <div class="hero-v4-inner">
+          <h1 class="hero-v4-title anim-fade-up anim-delay-1">
+            Everyday medicines.
+            <span class="hero-v4-title-accent">Care you can talk about</span>
+          </h1>
+          <p class="hero-v4-subtitle anim-fade-up anim-delay-2">
+            HIV and sexual wellness care for every identity: talk to a doctor, get your prescription, receive your medicines in plain packaging.
+          </p>
+
+          <div class="hero-v4-actions anim-fade-up anim-delay-3">
+            <a href="#services" class="btn--leaf-dark">Explore care options</a>
+            <a href="pharmacy.html" class="hero-v4-link">I have a prescription</a>
+          </div>
+
+          <!-- Interactive 3-Step Card (Consult / Prescription / Medicines) -->
+          <div class="hero-tabs-widget anim-fade-up anim-delay-4">
+            <input type="radio" name="hero-step" id="hero-tab-consult" class="hero-tab-radio" />
+            <input type="radio" name="hero-step" id="hero-tab-prescription" class="hero-tab-radio" />
+            <input type="radio" name="hero-step" id="hero-tab-medicines" class="hero-tab-radio" checked />
+
+            <div class="hero-step-card">
+              <div class="hero-step-panel panel-consult">
+                <div class="hero-step-icon-circle" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+                    <path d="M8 10h8M8 13h5" />
+                  </svg>
+                </div>
+                <div>
+                  <h2 class="hero-step-title">Consult a clinician</h2>
+                  <p class="hero-step-desc">Speak privately online or in person about HIV care, screening, or everyday symptoms.</p>
+                </div>
+              </div>
+
+              <div class="hero-step-panel panel-prescription">
+                <div class="hero-step-icon-circle" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M7 3.75h7l4 4v12.5H7z" />
+                    <path d="M14 3.75v4h4M9.5 12h5M9.5 15.5h5" />
+                  </svg>
+                </div>
+                <div>
+                  <h2 class="hero-step-title">Get your prescription</h2>
+                  <p class="hero-step-desc">Your doctor signs it online and it goes straight to the pharmacy.</p>
+                </div>
+              </div>
+
+              <div class="hero-step-panel panel-medicines">
+                <div class="hero-step-icon-circle" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z" />
+                    <path d="m3.3 7 8.7 5 8.7-5M12 22V12" />
+                  </svg>
+                </div>
+                <div>
+                  <h2 class="hero-step-title">Discreet delivery</h2>
+                  <p class="hero-step-desc">Receive verified medicines and essentials at your doorstep in plain, unbranded packaging.</p>
+                </div>
+              </div>
+
+            </div>
+
+            <div class="hero-tab-nav" role="tablist" aria-label="Care steps">
+              <label for="hero-tab-consult" class="hero-tab-label tab-consult">Consult</label>
+              <label for="hero-tab-prescription" class="hero-tab-label tab-prescription">Prescription</label>
+              <label for="hero-tab-medicines" class="hero-tab-label tab-medicines">Medicines</label>
+            </div>
+          </div>
+         </div>
+        </div>
+      </div>
+
+   
+    </section>
+
+    <hr class="hero-pharmacy-divider" aria-hidden="true" />
+
+    <!-- ================= PHARMACY CATEGORIES & BRANDS ================= -->
+    <section id="pharmacy" class="pharmacy-section">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <p class="eyebrow">TAAL+ PHARMACY</p>
+            <h2 class="heading-with-pill">
+              Find your everyday medicines
+            </h2>
+            <p class="section-subtitle">Explore these care topics or browse the full sample pharmacy catalog.</p>
+          </div>
+          <a href="pharmacy.html" class="btn btn--mint">
+            View all medicines
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </div><br>
+
+        <div class="cat-v4-grid">
+          <a href="#services" class="cat-v4-card">
+            <div class="cat-v4-stage cat-v4-stage--hiv">
+              <img src="assets/images/cat-pain-cutout.png" alt="Medicine illustration" class="cat-v4-img" loading="lazy" />
+              <h3 class="cat-v4-name">HIV</h3>
+            </div>
+            <div class="cat-v4-meta">
+              <p class="cat-v4-count">Explore care</p>
+              <span class="cat-v4-arrow" aria-hidden="true">&rarr;</span>
+            </div>
+          </a>
+
+          <a href="#services" class="cat-v4-card">
+            <div class="cat-v4-stage cat-v4-stage--hepatitis">
+              <img src="assets/images/cat-allergy-cutout.png" alt="Medicine illustration" class="cat-v4-img cat-v4-img--hepatitis" loading="lazy" />
+              <h3 class="cat-v4-name">Hepatitis B &amp; C</h3>
+            </div>
+            <div class="cat-v4-meta">
+              <p class="cat-v4-count">Explore care</p>
+              <span class="cat-v4-arrow" aria-hidden="true">&rarr;</span>
+            </div>
+          </a>
+
+          <a href="#services" class="cat-v4-card">
+            <div class="cat-v4-stage cat-v4-stage--pep">
+              <img src="assets/images/cat-vitamins-cutout.png" alt="Medicine illustration" class="cat-v4-img cat-v4-img--pep" loading="lazy" />
+              <h3 class="cat-v4-name">PEP</h3>
+            </div>
+            <div class="cat-v4-meta">
+              <p class="cat-v4-count">Explore care</p>
+              <span class="cat-v4-arrow" aria-hidden="true">&rarr;</span>
+            </div>
+          </a>
+
+          <a href="#services" class="cat-v4-card">
+            <div class="cat-v4-stage cat-v4-stage--prep">
+              <img src="assets/images/cat-prep-cutout.png" alt="PrEP medicine bottle and tablet" class="cat-v4-img cat-v4-img--prep" loading="lazy" />
+              <h3 class="cat-v4-name">PrEP</h3>
+            </div>
+            <div class="cat-v4-meta">
+              <p class="cat-v4-count">Explore care</p>
+              <span class="cat-v4-arrow" aria-hidden="true">&rarr;</span>
+            </div>
+          </a>
+        </div> </div>
+    </section>
+
+<!-- Partner Brand Strip (seamless right-to-left marquee with dot separators) -->
+        <div class="brand-marquee" aria-label="Featured healthcare brands">
+          <div class="brand-track">
+            <div class="brand-group">
+              <span class="brand-logo brand-logo--cetaphil">Cetaphil</span>
+              <span class="brand-dot" aria-hidden="true"></span>
+              <span class="brand-logo brand-logo--dabur">Dabur</span>
+              <span class="brand-dot" aria-hidden="true"></span>
+              <span class="brand-logo brand-logo--sebamed">sebamed</span>
+              <span class="brand-dot" aria-hidden="true"></span>
+              <span class="brand-logo brand-logo--accu">ACCU-CHEK</span>
+              <span class="brand-dot" aria-hidden="true"></span>
+              <span class="brand-logo brand-logo--morepen">Dr. Morepen</span>
+              <span class="brand-dot" aria-hidden="true"></span>
+              <span class="brand-logo brand-logo--bioderma">BIODERMA</span>
+              <span class="brand-dot" aria-hidden="true"></span>
+              <span class="brand-logo brand-logo--himalaya">Himalaya</span>
+              <span class="brand-dot" aria-hidden="true"></span>
+            </div>
+            <div class="brand-group" aria-hidden="true">
+              <span class="brand-logo brand-logo--cetaphil">Cetaphil</span>
+              <span class="brand-dot"></span>
+              <span class="brand-logo brand-logo--dabur">Dabur</span>
+              <span class="brand-dot"></span>
+              <span class="brand-logo brand-logo--sebamed">sebamed</span>
+              <span class="brand-dot"></span>
+              <span class="brand-logo brand-logo--accu">ACCU-CHEK</span>
+              <span class="brand-dot"></span>
+              <span class="brand-logo brand-logo--morepen">Dr. Morepen</span>
+              <span class="brand-dot"></span>
+              <span class="brand-logo brand-logo--bioderma">BIODERMA</span>
+              <span class="brand-dot"></span>
+              <span class="brand-logo brand-logo--himalaya">Himalaya</span>
+              <span class="brand-dot"></span>
+            </div>
+          </div>
+        </div>
+
+  
+    <!-- ================= SERVICES SECTION (WHAT WE PROVIDE) ================= -->
+    <section id="services" class="services-section">
+      <div class="container">
+        <div class="services-header">
+          <h2 class="heading-with-pill heading-with-pill--dark">
+            What we Provide
+          </h2>
+          <p class="section-subtitle">Consultations, tests, and checkups to help you take the next step.</p>
+        </div>
+
+        <div class="services-bento">
+          <!-- Tall left card -->
+          <article class="service-card service-card--featured">
+            <div class="service-card-media service-card-media--tall">
+              <img
+                src="assets/images/service-video-consult.jpg"
+                alt="Video consultation with a doctor on a smartphone"
+                loading="lazy"
+              />
+            </div>
+            <div class="service-card-body">
+              <h3 class="service-card-title service-card-title--lg">Connect with a doctor</h3>
+              <p class="service-card-desc">
+                Talk through symptoms, ask questions, or get guidance on your next steps.
+              </p>
+              <a href="#care-team" class="inline-arrow-link">
+                Explore consultations
+                <span class="arrow" aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Right column stacked horizontal cards -->
+          <div class="services-stack">
+            <article class="service-card service-card--horizontal service-card--lab">
+              <div class="service-card-body">
+                <h3 class="service-card-title">Lab tests</h3>
+                <p class="service-card-desc">Explore routine tests and diagnostics.</p>
+                <a href="#how-it-works" class="inline-arrow-link">
+                  Learn more
+                  <span class="arrow" aria-hidden="true">&rarr;</span>
+                </a>
+              </div>
+              <div class="service-card-media service-card-media--side">
+                <img
+                  src="assets/images/service-lab-tests.jpg"
+                  alt="Clinician with laboratory microscope"
+                  loading="lazy"
+                />
+              </div>
+            </article>
+
+            <article class="service-card service-card--horizontal service-card--checkup">
+              <div class="service-card-body">
+                <h3 class="service-card-title">Health checkups</h3>
+                <p class="service-card-desc">Explore preventive checkups and screenings.</p>
+                <a href="#how-it-works" class="inline-arrow-link">
+                  Learn more
+                  <span class="arrow" aria-hidden="true">&rarr;</span>
+                </a>
+              </div>
+              <div class="service-card-media service-card-media--side">
+                <img
+                  src="assets/images/service-health-checkup.png"
+                  alt="Patient having blood pressure measured during preventive health checkup"
+                  loading="lazy"
+                />
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= MEET THE DOCTORS SECTION ================= -->
+    <section id="care-team" class="doctors-v4-section">
+      <div class="container">
+        <div class="doctors-v4-header">
+          <p class="eyebrow">YOUR CARE TEAM</p>
+          <h2 class="heading-with-pill heading-with-pill--dark">
+            Meet the <i>doctors</i>
+          </h2>
+          <p class="section-subtitle">
+            Get to know the doctors behind TAAL+ and their areas of care.
+          </p>
+        </div>
+
+        <div class="doctors-v4-grid">
+          <div class="doctors-v4-track">
+            <div class="doctors-v4-group">
+          <article class="doctor-arch-card">
+            <div class="doctor-arch-frame doctor-arch-frame--1">
+              <img src="assets/images/doctor-apparao-kale.png" alt="Dr. Apparao Kale portrait" loading="lazy" />
+            </div>
+            <div class="doctor-nameplate">
+              <h3 class="doctor-nameplate-name">Dr. Apparao Kale</h3>
+              <p class="doctor-nameplate-role">Sexual &amp; Reproductive Health</p>
+            </div>
+          </article>
+
+          <article class="doctor-arch-card">
+            <div class="doctor-arch-frame doctor-arch-frame--2">
+              <img src="assets/images/doctor-smita-mahindrakar.png" alt="Dr. Smita Mahindrakar portrait" loading="lazy" />
+            </div>
+            <div class="doctor-nameplate">
+              <h3 class="doctor-nameplate-name">Dr. Smita Mahindrakar</h3>
+              <p class="doctor-nameplate-role">HIV Care, ART, STI &amp; STD</p>
+            </div>
+          </article>
+
+          <article class="doctor-arch-card">
+            <div class="doctor-arch-frame doctor-arch-frame--3">
+              <img src="assets/images/doctor-rahul-ratan-bagale.png" alt="Dr. Rahul Ratan Bagale portrait" loading="lazy" />
+            </div>
+            <div class="doctor-nameplate">
+              <h3 class="doctor-nameplate-name">Dr. Rahul Ratan Bagale</h3>
+              <p class="doctor-nameplate-role">Mental Health</p>
+            </div>
+          </article>
+
+          <article class="doctor-arch-card">
+            <div class="doctor-arch-frame doctor-arch-frame--4">
+              <img src="assets/images/doctor-sunil-gaikwad.png" alt="Dr. Sunil Gaikwad portrait" loading="lazy" />
+            </div>
+            <div class="doctor-nameplate">
+              <h3 class="doctor-nameplate-name">Dr. Sunil Gaikwad</h3>
+              <p class="doctor-nameplate-role">HIV Care, STI &amp; STD</p>
+            </div>
+          </article>
+
+          <article class="doctor-arch-card">
+            <div class="doctor-arch-frame doctor-arch-frame--1">
+              <img src="assets/images/doctor-sanjay-pujari.png" alt="Dr. Sanjay Pujari portrait" loading="lazy" />
+            </div>
+            <div class="doctor-nameplate">
+              <h3 class="doctor-nameplate-name">Dr. Sanjay Pujari</h3>
+              <p class="doctor-nameplate-role">HIV Care, STI &amp; STD</p>
+            </div>
+          </article>
+
+          <article class="doctor-arch-card">
+            <div class="doctor-arch-frame doctor-arch-frame--2">
+              <img src="assets/images/doctor-kanchan-pawar.png" alt="Dr. Kanchan Pawar portrait" loading="lazy" />
+            </div>
+            <div class="doctor-nameplate">
+              <h3 class="doctor-nameplate-name">Dr. Kanchan Pawar</h3>
+              <p class="doctor-nameplate-role">STI &amp; STD, LGBTQ+ Health</p>
+            </div>
+          </article>
+
+          <article class="doctor-arch-card">
+            <div class="doctor-arch-frame doctor-arch-frame--3">
+              <img src="assets/images/doctor-manisha-gujrathi.png" alt="Dr. Manisha Gujrathi portrait" loading="lazy" />
+            </div>
+            <div class="doctor-nameplate">
+              <h3 class="doctor-nameplate-name">Dr. Manisha Gujrathi</h3>
+              <p class="doctor-nameplate-role">Women&rsquo;s Health</p>
+            </div>
+          </article>
+            </div>
+
+            <div class="doctors-v4-group doctors-v4-group--clone" aria-hidden="true">
+              <article class="doctor-arch-card">
+                <div class="doctor-arch-frame doctor-arch-frame--1">
+                  <img src="assets/images/doctor-apparao-kale.png" alt="" loading="lazy" />
+                </div>
+                <div class="doctor-nameplate">
+                  <h3 class="doctor-nameplate-name">Dr. Apparao Kale</h3>
+                  <p class="doctor-nameplate-role">Sexual &amp; Reproductive Health</p>
+                </div>
+              </article>
+
+              <article class="doctor-arch-card">
+                <div class="doctor-arch-frame doctor-arch-frame--2">
+                  <img src="assets/images/doctor-smita-mahindrakar.png" alt="" loading="lazy" />
+                </div>
+                <div class="doctor-nameplate">
+                  <h3 class="doctor-nameplate-name">Dr. Smita Mahindrakar</h3>
+                  <p class="doctor-nameplate-role">HIV Care, ART, STI &amp; STD</p>
+                </div>
+              </article>
+
+              <article class="doctor-arch-card">
+                <div class="doctor-arch-frame doctor-arch-frame--3">
+                  <img src="assets/images/doctor-rahul-ratan-bagale.png" alt="" loading="lazy" />
+                </div>
+                <div class="doctor-nameplate">
+                  <h3 class="doctor-nameplate-name">Dr. Rahul Ratan Bagale</h3>
+                  <p class="doctor-nameplate-role">Mental Health</p>
+                </div>
+              </article>
+
+              <article class="doctor-arch-card">
+                <div class="doctor-arch-frame doctor-arch-frame--4">
+                  <img src="assets/images/doctor-sunil-gaikwad.png" alt="" loading="lazy" />
+                </div>
+                <div class="doctor-nameplate">
+                  <h3 class="doctor-nameplate-name">Dr. Sunil Gaikwad</h3>
+                  <p class="doctor-nameplate-role">HIV Care, STI &amp; STD</p>
+                </div>
+              </article>
+
+              <article class="doctor-arch-card">
+                <div class="doctor-arch-frame doctor-arch-frame--1">
+                  <img src="assets/images/doctor-sanjay-pujari.png" alt="" loading="lazy" />
+                </div>
+                <div class="doctor-nameplate">
+                  <h3 class="doctor-nameplate-name">Dr. Sanjay Pujari</h3>
+                  <p class="doctor-nameplate-role">HIV Care, STI &amp; STD</p>
+                </div>
+              </article>
+
+              <article class="doctor-arch-card">
+                <div class="doctor-arch-frame doctor-arch-frame--2">
+                  <img src="assets/images/doctor-kanchan-pawar.png" alt="" loading="lazy" />
+                </div>
+                <div class="doctor-nameplate">
+                  <h3 class="doctor-nameplate-name">Dr. Kanchan Pawar</h3>
+                  <p class="doctor-nameplate-role">STI &amp; STD, LGBTQ+ Health</p>
+                </div>
+              </article>
+
+              <article class="doctor-arch-card">
+                <div class="doctor-arch-frame doctor-arch-frame--3">
+                  <img src="assets/images/doctor-manisha-gujrathi.png" alt="" loading="lazy" />
+                </div>
+                <div class="doctor-nameplate">
+                  <h3 class="doctor-nameplate-name">Dr. Manisha Gujrathi</h3>
+                  <p class="doctor-nameplate-role">Women&rsquo;s Health</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ================= HOW IT WORKS SECTION ================= -->
+    <section id="how-it-works" class="how-section">
+      <div class="container">
+        <h2 class="display-heading">
+          How it <i>works</i>
+        </h2>
+
+        <div class="steps-timeline">
+          <!-- Step 01 -->
+          <div class="step-item">
+            <div class="step-ring-wrap step-ring-wrap--brown">
+              <svg class="step-ring-svg" viewBox="0 0 180 180" aria-hidden="true">
+                <path
+                  d="M 148 134 A 74 74 0 1 1 158 96"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="11"
+                  stroke-linecap="round"
+                />
+                <path
+                  d="M 144 84 L 158 98 L 170 82"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="11"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              <div class="step-circle step-circle--sand">
+                <span class="step-num">01</span>
+                <span class="step-label">Connect</span>
+              </div>
+            </div>
+            <p class="step-desc">Reach out to the care team and tell us what you&rsquo;d like help with.</p>
+          </div>
+
+          <div class="step-connector step-connector--forward" aria-hidden="true">
+            <span class="connector-dot">&rarr;</span>
+          </div>
+
+          <!-- Step 02 -->
+          <div class="step-item">
+            <div class="step-ring-wrap step-ring-wrap--lime">
+              <svg class="step-ring-svg" viewBox="0 0 180 180" aria-hidden="true">
+                <path
+                  d="M 148 134 A 74 74 0 1 1 158 96"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="11"
+                  stroke-linecap="round"
+                />
+                <path
+                  d="M 144 84 L 158 98 L 170 82"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="11"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              <div class="step-circle step-circle--mint">
+                <span class="step-num">02</span>
+                <span class="step-label">Consult</span>
+              </div>
+            </div>
+            <p class="step-desc">Speak privately with a clinician about your concerns and health history.</p>
+          </div>
+
+          <div class="step-connector step-connector--turn" aria-hidden="true">
+            <span class="connector-dot">&rarr;</span>
+          </div>
+
+          <!-- Step 03 -->
+          <div class="step-item">
+            <div class="step-ring-wrap step-ring-wrap--gold">
+              <svg class="step-ring-svg" viewBox="0 0 180 180" aria-hidden="true">
+                <path
+                  d="M 148 134 A 74 74 0 1 1 158 96"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="11"
+                  stroke-linecap="round"
+                />
+                <path
+                  d="M 144 84 L 158 98 L 170 82"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="11"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              <div class="step-circle step-circle--ivory">
+                <span class="step-num">03</span>
+                <span class="step-label">Test &amp; plan</span>
+              </div>
+            </div>
+            <p class="step-desc">Your clinician can recommend tests and talk through your options.</p>
+          </div>
+
+          <div class="step-connector step-connector--return" aria-hidden="true">
+            <span class="connector-dot">&rarr;</span>
+          </div>
+
+          <!-- Step 04 -->
+          <div class="step-item">
+            <div class="step-ring-wrap step-ring-wrap--brown">
+              <svg class="step-ring-svg" viewBox="0 0 180 180" aria-hidden="true">
+                <circle
+                  cx="90"
+                  cy="90"
+                  r="74"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="11"
+                />
+              </svg>
+              <div class="step-circle step-circle--sand">
+                <span class="step-num">04</span>
+                <span class="step-label">Follow-up<br />support</span>
+              </div>
+            </div>
+            <p class="step-desc">Get guidance on your next steps and ask questions as they come up.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= WHY PEOPLE CHOOSE TAAL+ ================= -->
+    <section id="why-taal" class="why-section">
+      <div class="container why-grid">
+        <div class="why-intro">
+          <h2 class="display-heading display-heading--stacked">
+            Why people<br />
+            choose<br />
+            <i>TAAL+</i>
+          </h2>
+          <p class="why-copy">
+            More than 20 years in HIV care shape how we listen, answer your questions, and help you take the next step.
+          </p>
+        </div>
+
+        <div class="why-list-wrapper">
+          <div class="why-list">
+            <a href="#services" class="why-bar why-bar--brown">
+              <span class="why-num">01</span>
+              <span class="why-bar-title">HIV care, built on experience</span>
+              <span class="why-bar-note">More than 20 years in HIV care.</span>
+              <span class="why-arrow" aria-hidden="true">&rarr;</span>
+            </a>
+
+            <a href="#services" class="why-bar why-bar--lime">
+              <span class="why-num">02</span>
+              <span class="why-bar-title">Consult on your terms</span>
+              <span class="why-bar-note">Meet virtually or visit the clinic.</span>
+              <span class="why-arrow" aria-hidden="true">&rarr;</span>
+            </a>
+
+            <a href="#care-team" class="why-bar why-bar--mint">
+              <span class="why-num">03</span>
+              <span class="why-bar-title">No judgment, ever</span>
+              <span class="why-bar-note">Care that respects your privacy.</span>
+              <span class="why-arrow" aria-hidden="true">&rarr;</span>
+            </a>
+
+            <a href="#care-team" class="why-bar why-bar--sand">
+              <span class="why-num">04</span>
+              <span class="why-bar-title">One team, under one roof</span>
+              <span class="why-bar-note">Doctors, counselors, and lab services.</span>
+              <span class="why-arrow" aria-hidden="true">&rarr;</span>
+            </a>
+          </div>
+          <div class="why-right-rule" aria-hidden="true"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TESTIMONIALS ================= -->
+    <section class="testimonials-section">
+      <div class="container">
+        <div class="testimonials-header">
+          <h2 class="section-title">What clients say about TAAL+</h2>
+          <p class="testimonials-note">Sample quotes and ratings, not verified reviews.</p>
+        </div>
+
+        <!-- Pure CSS Interactive Pagination -->
+        <div class="testimonial-slider">
+          <input type="radio" name="testimonial-page" id="t-page-1" class="slider-radio" />
+          <input type="radio" name="testimonial-page" id="t-page-2" class="slider-radio" checked />
+          <input type="radio" name="testimonial-page" id="t-page-3" class="slider-radio" />
+          <input type="radio" name="testimonial-page" id="t-page-4" class="slider-radio" />
+
+          <div class="testimonial-slides">
+            <!-- Page 1 -->
+            <div class="testimonial-pair pair-1">
+              <blockquote class="testimonial-card">
+                <div class="stars" aria-label="5 out of 5 stars">
+                  <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span>
+                </div>
+                <p class="quote-text">
+                  &ldquo;Booking a confidential consultation took under two minutes, and the clinician answered every question calmly.&rdquo;
+                </p>
+                <footer class="quote-topic">Consultations</footer>
+              </blockquote>
+
+              <blockquote class="testimonial-card">
+                <div class="stars" aria-label="5 out of 5 stars">
+                  <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span>
+                </div>
+                <p class="quote-text">
+                  &ldquo;Discreet packaging and clear dosage notes made refilling my prescription completely stress-free.&rdquo;
+                </p>
+                <footer class="quote-topic">Pharmacy delivery</footer>
+              </blockquote>
+            </div>
+
+            <!-- Page 2 -->
+            <div class="testimonial-pair pair-2">
+              <blockquote class="testimonial-card">
+                <div class="stars" aria-label="4 out of 5 stars">
+                  <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span class="star-empty">&#9734;</span>
+                </div>
+                <p class="quote-text">
+                  &ldquo;The lab tests and checkups were easy to tell apart. I would like to see more detail about each test.&rdquo;
+                </p>
+                <footer class="quote-topic">Lab tests</footer>
+              </blockquote>
+
+              <blockquote class="testimonial-card">
+                <div class="stars" aria-label="5 out of 5 stars">
+                  <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span>
+                </div>
+                <p class="quote-text">
+                  &ldquo;The cart was simple to review, and I could change the delivery PIN without losing my place.&rdquo;
+                </p>
+                <footer class="quote-topic">Cart and delivery</footer>
+              </blockquote>
+            </div>
+          </div>
+
+          <div class="slider-dots" role="tablist" aria-label="Testimonial slides">
+            <label for="t-page-1" class="dot dot-1" title="Show slide 1"></label>
+            <label for="t-page-2" class="dot dot-2" title="Show slide 2"></label>
+            <label for="t-page-3" class="dot dot-3" title="Show slide 3"></label>
+            <label for="t-page-4" class="dot dot-4" title="Show slide 4"></label>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FAQ SECTION ================= -->
+    <section id="faqs" class="faq-section">
+      <div class="container">
+        <hr class="section-divider" />
+        <div class="faq-grid">
+          <div class="faq-intro">
+            <h2 class="section-title">Frequently asked questions</h2>
+            <p class="section-subtitle">About the pharmacy, consultations, and HIV care.</p>
+          </div>
+
+          <div class="faq-list">
+            <details class="faq-item">
+              <summary class="faq-question">
+                <span>How do I find a medicine?</span>
+                <svg class="faq-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="m4 6 4 4 4-4" />
+                </svg>
+              </summary>
+              <div class="faq-answer">
+                <p>
+                  You can use the search bar at the top of the page to look up a medicine by name, browse the care topics above, or visit the pharmacy catalog for available everyday essentials.
+                </p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">
+                <span>Can I book a consultation online?</span>
+                <svg class="faq-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="m4 6 4 4 4-4" />
+                </svg>
+              </summary>
+              <div class="faq-answer">
+                <p>
+                  Yes. You can connect with a clinician virtually through a private video consultation or visit our Pune clinic in person—whichever feels most comfortable for you.
+                </p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">
+                <span>Do I need an HIV test before I speak with a doctor?</span>
+                <svg class="faq-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="m4 6 4 4 4-4" />
+                </svg>
+              </summary>
+              <div class="faq-answer">
+                <p>
+                  No prior test is required. Our care team can talk through your questions first and guide you on preventive options, appropriate screening, or follow-up steps.
+                </p>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">
+                <span>Do I need to share health information here?</span>
+                <svg class="faq-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="m4 6 4 4 4-4" />
+                </svg>
+              </summary>
+              <div class="faq-answer">
+                <p>
+                  Only share what you are comfortable sharing when speaking directly with your clinician. Your privacy and confidentiality are respected at every step of your care.
+                </p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer id="contact" class="site-footer" >
+    <div class="container footer-grid">
+      <div class="footer-brand-col">
+        <p class="footer-logo">TAAL+</p>
+        <p class="footer-tagline">Complete Healthcare</p>
+        <p class="footer-desc">Pharmacy and HIV care in Pune.</p>
+      </div>
+
+      <div class="footer-contact-col">
+        <h3 class="footer-heading">Visit or contact us</h3>
+        <address class="footer-address">
+          401&ndash;404 Ganga Prestige Arcade, Laxmi Road, opposite Ghode Pir Bus Stop, New Nana Peth, Pune, Maharashtra 411002.
+        </address>
+        <div class="footer-contact-links">
+          <a href="mailto:contact@taalcare.com" class="footer-link-underline">contact@taalcare.com</a>
+          <a
+            href="https://maps.google.com/?q=Ganga+Prestige+Arcade,+Laxmi+Road,+New+Nana+Peth,+Pune,+Maharashtra+411002"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="footer-link-underline"
+          >
+            <span>Get directions</span>
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-nav-col">
+        <h3 class="footer-heading">Explore TAAL+</h3>
+        <ul class="footer-nav-list">
+          <li><a href="pharmacy.html">Pharmacy</a></li>
+          <li><a href="#care-team">Care team</a></li>
+          <li><a href="#faqs">FAQs</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-map-col">
+        <h3 class="footer-heading">Find us on the map</h3>
+        <div class="footer-map-frame">
+          <iframe
+            title="TAAL+ Healthcare Location Map in Pune"
+            src="https://maps.google.com/maps?q=Ganga%20Prestige%20Arcade%2C%20Laxmi%20Road%2C%20New%20Nana%20Peth%2C%20Pune%2C%20Maharashtra%20411002&t=&z=16&ie=UTF8&iwloc=&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen
+          ></iframe>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Help Button -->
+  <a href="#faqs" class="floating-help" aria-label="Help and FAQs" title="Help &amp; FAQs">?</a>
+  <script>
+    (() => {
+      const widget = document.querySelector(".hero-tabs-widget");
+      if (!widget) return;
+
+      const steps = Array.from(widget.querySelectorAll(".hero-tab-radio"));
+      const motionPreference = window.matchMedia("(prefers-reduced-motion: reduce)");
+      let rotationTimer;
+      let isHovered = false;
+      let hasFocus = false;
+
+      const scheduleNextStep = () => {
+        window.clearTimeout(rotationTimer);
+        if (isHovered || hasFocus || document.hidden || motionPreference.matches) return;
+
+        rotationTimer = window.setTimeout(() => {
+          const currentIndex = steps.findIndex((step) => step.checked);
+          const nextStep = steps[(currentIndex + 1) % steps.length];
+          nextStep.checked = true;
+          nextStep.dispatchEvent(new Event("change", { bubbles: true }));
+        }, 4500);
+      };
+
+      widget.addEventListener("mouseenter", () => {
+        isHovered = true;
+        scheduleNextStep();
+      });
+      widget.addEventListener("mouseleave", () => {
+        isHovered = false;
+        scheduleNextStep();
+      });
+      widget.addEventListener("focusin", () => {
+        hasFocus = true;
+        scheduleNextStep();
+      });
+      widget.addEventListener("focusout", (event) => {
+        hasFocus = widget.contains(event.relatedTarget);
+        scheduleNextStep();
+      });
+      widget.addEventListener("change", scheduleNextStep);
+      document.addEventListener("visibilitychange", scheduleNextStep);
+
+      if (typeof motionPreference.addEventListener === "function") {
+        motionPreference.addEventListener("change", scheduleNextStep);
+      } else {
+        motionPreference.addListener(scheduleNextStep);
+      }
+
+      scheduleNextStep();
+    })();
+  </script>
+  <script src="scroll-reveal.js" defer></script>
+</body>
+</html>
